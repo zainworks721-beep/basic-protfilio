@@ -7,7 +7,297 @@ body {
   -moz-osx-font-smoothing: grayscale;
 }
 
-code {
-  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
-    monospace;
+
+.home-section {
+  height: calc(100vh - 60px);
+  /* Navbar ki height minus ki hai */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #1a1a2e;
+  color: white;
+  text-align: center;
+  padding: 0 20px;
+}
+
+.home-content h3 {
+  color: #00fff5;
+  font-size: 1.2rem;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  margin-bottom: 10px;
+}
+
+.home-content h1 {
+  font-size: 3.5rem;
+  margin: 10px 0;
+}
+
+.home-content .highlight {
+  color: #00fff5;
+  font-weight: bold;
+}
+
+.home-content h2 {
+  font-size: 1.8rem;
+  color: #888;
+  margin-bottom: 20px;
+}
+
+.home-content p {
+  max-width: 500px;
+  margin: 0 auto 30px auto;
+  color: #ccc;
+  line-height: 1.6;
+}
+
+.btn {
+  display: inline-block;
+  background-color: #00fff5;
+  color: #1a1a2e;
+  padding: 12px 30px;
+  border-radius: 25px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: all 0.3s ease;
+}
+
+.btn:hover {
+  background-color: #fff;
+  transform: translateY(-3px);
+  box-shadow: 0 5px 15px rgba(0, 255, 245, 0.4);
+}
+
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #1a1a2e;
+  padding: 1rem 2rem;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.logo {
+  color: #00fff5;
+  font-size: 1.5rem;
+  font-weight: bold;
+}
+
+.nav-links {
+  display: flex;
+  list-style: none;
+  gap: 2rem;
+}
+
+.nav-links a {
+  color: #fff;
+  text-decoration: none;
+  font-size: 1rem;
+  transition: color 0.3s ease;
+}
+
+.nav-links a:hover {
+  color: #00fff5;
+}
+
+.contact-section {
+  background-color: #1a1a2e;
+  color: #ffffff;
+  padding: 80px 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.contact-container {
+  max-width: 900px;
+  width: 100%;
+  text-align: center;
+}
+
+.contact-title {
+  font-size: 2.5rem;
+  margin-bottom: 10px;
+  font-weight: bold;
+}
+
+.contact-title .highlight {
+  color: #00fff5;
+}
+
+.contact-subtitle {
+  color: #888;
+  margin-bottom: 50px;
+}
+
+.contact-content {
+  display: grid;
+  grid-template-columns: 1fr 1.2fr;
+  gap: 40px;
+  text-align: left;
+}
+
+/* Info Side */
+.contact-info h3 {
+  font-size: 1.8rem;
+  color: #00fff5;
+  margin-bottom: 15px;
+}
+
+.contact-info p {
+  color: #ccc;
+  line-height: 1.6;
+  margin-bottom: 25px;
+}
+
+.info-details p {
+  margin-bottom: 15px;
+  font-size: 1.1rem;
+}
+
+.info-details span {
+  color: #00fff5;
+  margin-left: 10px;
+}
+
+/* Form Side */
+.contact-form {
+  background-color: #162447;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+}
+
+.form-group {
+  margin-bottom: 20px;
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 8px;
+  color: #e2e8f0;
+  font-weight: 500;
+}
+
+.form-group input,
+.form-group textarea {
+  width: 100%;
+  padding: 12px;
+  background-color: #1a1a2e;
+  border: 1px solid #2e2e4f;
+  border-radius: 5px;
+  color: #fff;
+  font-size: 1rem;
+  outline: none;
+  transition: border-color 0.3s ease;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+  border-color: #00fff5;
+}
+
+.submit-btn {
+  width: 100%;
+  background-color: #00fff5;
+  color: #1a1a2e;
+  padding: 12px;
+  border: none;
+  border-radius: 5px;
+  font-size: 1rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.submit-btn:hover {
+  background-color: #fff;
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px rgba(0, 255, 245, 0.3);
+}
+
+/* Responsive Design for Mobile */
+@media (max-width: 768px) {
+  .contact-content {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+}
+
+
+.skills-section {
+  background-color: #1a1a2e; /* Same background color jo pehle use kiya */
+  color: #ffffff;
+  padding: 80px 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.skills-container {
+  max-width: 800px;
+  width: 100%;
+  text-align: center;
+}
+
+.skills-title {
+  font-size: 2.5rem;
+  margin-bottom: 10px;
+  font-weight: bold;
+}
+
+.skills-title .highlight {
+  color: #00fff5; /* Cool Cyan color */
+}
+
+.skills-subtitle {
+  color: #888;
+  margin-bottom: 40px;
+  font-size: 1rem;
+}
+
+.skills-list {
+  display: flex;
+  flex-direction: column;
+  gap: 25px; /* Har skill ke beech ka gap */
+  text-align: left;
+}
+
+.skill-card {
+  width: 100%;
+}
+
+.skill-info {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 8px;
+  font-size: 1.1rem;
+  font-weight: 500;
+}
+
+.skill-name {
+  color: #e2e8f0;
+}
+
+.skill-level {
+  color: #00fff5;
+}
+
+/* Progress Bar Styles */
+.progress-bar-bg {
+  width: 100%;
+  height: 10px;
+  background-color: #2e2e4f;
+  border-radius: 5px;
+  overflow: hidden;
+}
+
+.progress-bar-fill {
+  height: 100%;
+  background: linear-gradient(90deg, #00fff5, #0072ff); /* Gradient effect */
+  border-radius: 5px;
+  transition: width 1s ease-in-out; /* Smooth loading animation */
 }
