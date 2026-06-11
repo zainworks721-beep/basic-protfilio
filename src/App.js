@@ -2,11 +2,11 @@ import Navbar from "./Component/Navbar.js";
 import Home from "./Component/Home.js";
 import Skill from "./Component/Skill.js";
 import Contact from "./Component/Contact.js";
-import { BrowserRouter, Routes, Route } from 'react-router-dom';
+import { HashRouter , Routes, Route } from 'react-router-dom';
 
 function App() {
   return (
-    <BrowserRouter>
+    <HashRouter >
 
       <Navbar />
 
@@ -23,7 +23,7 @@ function App() {
         <Route path="/contact" element={<Contact/>} />
       </Routes>
 
-    </BrowserRouter>
+    </HashRouter>
   );
 }
 
