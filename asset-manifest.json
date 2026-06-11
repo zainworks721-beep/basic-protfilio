@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/basic-protfilio/static/css/main.0667e095.css",
+    "main.js": "/basic-protfilio/static/js/main.9b33b0c9.js",
+    "static/js/453.fd2f0c4a.chunk.js": "/basic-protfilio/static/js/453.fd2f0c4a.chunk.js",
+    "index.html": "/basic-protfilio/index.html",
+    "main.0667e095.css.map": "/basic-protfilio/static/css/main.0667e095.css.map",
+    "main.9b33b0c9.js.map": "/basic-protfilio/static/js/main.9b33b0c9.js.map",
+    "453.fd2f0c4a.chunk.js.map": "/basic-protfilio/static/js/453.fd2f0c4a.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.0667e095.css",
+    "static/js/main.9b33b0c9.js"
+  ]
+}
