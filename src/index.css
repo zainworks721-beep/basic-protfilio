@@ -80,9 +80,10 @@ body {
   z-index: 100;
 }
 
-.logo {
-  color: #00fff5;
-  font-size: 1.5rem;
+.logo a{
+  text-decoration: none;
+    color: #00fff5 !important;
+  font-size: 1.5rem !important;
   font-weight: bold;
 }
 
@@ -300,4 +301,11 @@ body {
   background: linear-gradient(90deg, #00fff5, #0072ff); /* Gradient effect */
   border-radius: 5px;
   transition: width 1s ease-in-out; /* Smooth loading animation */
+}
+
+.blue{
+
+  border-bottom: 2px solid #00fff5;
+  color: white;
+
 }

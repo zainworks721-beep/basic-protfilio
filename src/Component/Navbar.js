@@ -5,11 +5,11 @@ export default function Navbar() {
         <>
 
             <nav className="navbar">
-                <div className="logo">MyPortfolio</div>
+                <div className="logo"><NavLink to="/home">MyPortfolio</NavLink></div>
                 <ul className="nav-links">
-                    <li><NavLink to="/home">Home</NavLink></li>
-                    <li><NavLink to="/skill">Skills</NavLink></li>
-                    <li><NavLink to="/contact">Contact</NavLink></li>
+                    <li><NavLink className={(e) => e.isActive ? "blue" : ""} to="/home">Home</NavLink></li>
+                    <li><NavLink className={(e) => e.isActive ? "blue" : ""} to="/skill">Skills</NavLink></li>
+                    <li><NavLink className={(e) => e.isActive ? "blue" : ""} to="/contact">Contact</NavLink></li>
                 </ul>
             </nav>
 
